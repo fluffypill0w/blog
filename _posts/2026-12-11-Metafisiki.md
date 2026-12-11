@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title:  "τα άγουρα"
+title:  "μεταφυσική"
 date:   2026-12-11 16:26:23 +0200
 categories: Poetry
 ---
